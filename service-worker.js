@@ -1,5 +1,5 @@
-const release = "3e2f642bdccf379c"
-const shell = ["./","./app.webmanifest","./finhope.svg","./hope-landscape.webp","./icon-180.png","./icon-192.png","./icon-512.png","./icon-maskable.png","./assets/index-BJCwzWUv.css","./assets/index-CLUQLLJN.js"]
+const release = "1bdb0dd3cf3c898b"
+const shell = ["./","./app.webmanifest","./finhope.svg","./hope-landscape.webp","./icon-180.png","./icon-192.png","./icon-512.png","./icon-maskable.png","./assets/index-DfoLpOR2.css","./assets/index-oWg_Q4aJ.js"]
 const scope = new URL(self.registration.scope)
 const prefix = `finhope:${scope.pathname}:`
 const cacheName = prefix + release
